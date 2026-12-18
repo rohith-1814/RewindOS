@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"RewindOS • Local tab companion","version":"1.0.0","permissions":["tabs","alarms","storage"],"host_permissions":["http://127.0.0.1/*"],"background":{"service_worker":"worker.js"},"options_page":"options.html","incognito":"not_allowed"}

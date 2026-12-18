@@ -1,0 +1,5 @@
+SQLAlchemy>=2.0,<2.2
+alembic>=1.13,<2
+psutil>=6
+pywin32>=308; sys_platform=="win32"
+dateparser>=1.2

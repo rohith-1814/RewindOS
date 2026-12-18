@@ -1,0 +1,1 @@
+{"name":"rewindos-local","version":"1.0.0","publisher":"rewindos","engines":{"vscode":"^1.95.0"},"main":"./extension.js","activationEvents":["onStartupFinished"],"contributes":{"commands":[{"command":"rewind.pair","title":"RewindOS: Pair local engine"}]}}
